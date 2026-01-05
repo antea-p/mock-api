@@ -1,0 +1,418 @@
+{
+  "production_builds": [
+    {
+      "id": "bld_001",
+      "startTime": "2025-10-24T09:00:00Z",
+      "endTime": "2025-10-24T12:00:00Z",
+      "status": "BUILT",
+      "slicePath": "/files/slices/bld_001.jpg",
+      "batches": []
+    },
+    {
+      "id": "bld_002",
+      "startTime": "2025-10-24T13:30:00Z",
+      "endTime": "2025-10-24T17:00:00Z",
+      "status": "BUILT",
+      "slicePath": "/files/slices/bld_002.pwmb",
+      "batches": [
+        {
+          "quantity": 5,
+          "partId": "6f1a2b3c-4d5e-6f7a-8b9c-0d1e2f3a4b5c",
+          "itemId": "2025102402-0001",
+          "fileTypes": [
+            "ORIGINAL",
+            "PRE_SUPPORTED"
+          ]
+        },
+        {
+          "quantity": 15,
+          "partId": "d3f2c1b0-a9e8-7d6c-5b4a-392817161514",
+          "itemId": "2025102402-0002",
+          "fileTypes": [
+            "ORIGINAL",
+            "FIXED"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bld_003",
+      "startTime": "2025-10-25T08:00:00Z",
+      "endTime": "2025-10-25T11:30:00Z",
+      "status": "BUILT",
+      "slicePath": "/files/slices/bld_003.pwmb",
+      "batches": [
+        {
+          "quantity": 20,
+          "partId": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
+          "itemId": "2025102501-0001",
+          "fileTypes": [
+            "ORIGINAL",
+            "FIXED",
+            "PRE_SUPPORTED"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bld_004",
+      "startTime": "2025-10-26T08:00:00Z",
+      "endTime": "2025-10-26T12:00:00Z",
+      "status": "BUILT",
+      "slicePath": "/files/slices/bld_004.pwmb",
+      "batches": [
+        {
+          "quantity": 10,
+          "partId": "8b1c8d5c-6c4b-4a2d-9cf9-3f06bcd9a9b1",
+          "itemId": "2025102601-0001",
+          "fileTypes": [
+            "ORIGINAL",
+            "PRE_SUPPORTED"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bld_005",
+      "startTime": "2025-11-21T08:00:00Z",
+      "endTime": "2025-11-21T12:00:00Z",
+      "status": "NEW",
+      "slicePath": null,
+      "batches": [
+        {
+          "quantity": 10,
+          "partId": "8b1c8d5c-6c4b-4a2d-9cf9-3f06bcd9a9b1",
+          "itemId": "2025102601-0001",
+          "fileTypes": [
+            "ORIGINAL",
+            "PRE_SUPPORTED"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bld_006",
+      "startTime": "2025-11-23T08:00:00Z",
+      "endTime": "2025-11-23T12:00:00Z",
+      "status": "NEW",
+      "slicePath": null,
+      "batches": [
+        {
+          "quantity": 10,
+          "partId": "8b1c8d5c-6c4b-4a2d-9cf9-3f06bcd9a9b1",
+          "itemId": "2025102601-0001",
+          "fileTypes": [
+            "ORIGINAL",
+            "PRE_SUPPORTED"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bld_007",
+      "startTime": "2025-11-26T00:30:00Z",
+      "endTime": "2025-11-26T01:00:00Z",
+      "status": "NEW",
+      "slicePath": null,
+      "batches": [
+        {
+          "quantity": 10,
+          "partId": "8b1c8d5c-6c4b-4a2d-9cf9-3f06bcd9a9b1",
+          "itemId": "2025102601-0001",
+          "fileTypes": [
+            "ORIGINAL",
+            "PRE_SUPPORTED"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bld_008",
+      "startTime": "2025-11-27T00:00:00Z",
+      "endTime": "2025-11-27T01:00:00Z",
+      "status": "NEW",
+      "slicePath": null,
+      "batches": [
+        {
+          "quantity": 10,
+          "partId": "8b1c8d5c-6c4b-4a2d-9cf9-3f06bcd9a9b1",
+          "itemId": "2025102601-0001",
+          "fileTypes": [
+            "ORIGINAL",
+            "PRE_SUPPORTED"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bld_009",
+      "startTime": "2025-11-28T10:00:00Z",
+      "endTime": "2025-11-28T11:00:00Z",
+      "status": "NEW",
+      "slicePath": null,
+      "batches": [
+        {
+          "quantity": 10,
+          "partId": "8b1c8d5c-6c4b-4a2d-9cf9-3f06bcd9a9b1",
+          "itemId": "2025102601-0001",
+          "fileTypes": [
+            "ORIGINAL",
+            "PRE_SUPPORTED"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bld_010",
+      "startTime": "2025-01-12T23:00:00Z",
+      "endTime": "2025-01-12T23:59:59Z",
+      "status": "NEW",
+      "slicePath": null,
+      "batches": [
+        {
+          "quantity": 10,
+          "partId": "8b1c8d5c-6c4b-4a2d-9cf9-3f06bcd9a9b1",
+          "itemId": "2025102601-0001",
+          "fileTypes": [
+            "ORIGINAL",
+            "PRE_SUPPORTED"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bld_011",
+      "startTime": "2025-12-15T09:00:00Z",
+      "endTime": "2025-12-15T13:00:00Z",
+      "status": "NEW",
+      "slicePath": null,
+      "batches": [
+        {
+          "quantity": 8,
+          "partId": "7f8e9d0c-1b2a-3f4e-5d6c-7b8a9f0e1d2c",
+          "itemId": "2025121501-0001",
+          "fileTypes": [
+            "ORIGINAL",
+            "PRE_SUPPORTED"
+          ]
+        },
+        {
+          "quantity": 12,
+          "partId": "1f2e3d4c-5b6a-7f8e-9d0c-1b2a3f4e5d6c",
+          "itemId": "2025121501-0002",
+          "fileTypes": [
+            "ORIGINAL",
+            "PRE_SUPPORTED"
+          ]
+        },
+        {
+          "quantity": 12,
+          "partId": "5e6f7a8b-9c0d-1e2f-3a4b-5c6d7e8f9a0b",
+          "itemId": "2025121501-0002",
+          "fileTypes": [
+            "ORIGINAL",
+            "PRE_SUPPORTED"
+          ]
+        },
+        {
+          "quantity": 12,
+          "partId": "e3f4a5b6-c7d8-9e0f-1a2b-3c4d5e6f7a8b",
+          "itemId": "2025121501-0002",
+          "fileTypes": [
+            "ORIGINAL",
+            "PRE_SUPPORTED"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bld_012",
+      "startTime": "2025-12-16T09:00:00Z",
+      "endTime": "2025-12-16T13:00:00Z",
+      "status": "NEW",
+      "slicePath": null,
+      "batches": [
+        {
+          "quantity": 8,
+          "partId": "7f8e9d0c-1b2a-3f4e-5d6c-7b8a9f0e1d2c",
+          "itemId": "2025121501-0001",
+          "fileTypes": [
+            "ORIGINAL",
+            "PRE_SUPPORTED"
+          ]
+        },
+        {
+          "quantity": 12,
+          "partId": "1f2e3d4c-5b6a-7f8e-9d0c-1b2a3f4e5d6c",
+          "itemId": "2025121501-0002",
+          "fileTypes": [
+            "ORIGINAL",
+            "PRE_SUPPORTED"
+          ]
+        },
+        {
+          "quantity": 12,
+          "partId": "5e6f7a8b-9c0d-1e2f-3a4b-5c6d7e8f9a0b",
+          "itemId": "2025121501-0002",
+          "fileTypes": [
+            "ORIGINAL",
+            "PRE_SUPPORTED"
+          ]
+        },
+        {
+          "quantity": 12,
+          "partId": "e3f4a5b6-c7d8-9e0f-1a2b-3c4d5e6f7a8b",
+          "itemId": "2025121501-0002",
+          "fileTypes": [
+            "ORIGINAL",
+            "PRE_SUPPORTED"
+          ]
+        },
+        {
+          "quantity": 12,
+          "partId": "5a6b7c8d-9e0f-1a2b-3c4d-5e6f7a8b9c0d",
+          "itemId": "2025121501-0002",
+          "fileTypes": [
+            "ORIGINAL",
+            "PRE_SUPPORTED"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bld_013",
+      "startTime": "2026-01-04T08:30:00Z",
+      "endTime": "2026-01-04T12:00:00Z",
+      "status": "NEW",
+      "slicePath": null,
+      "batches": [
+        {
+          "quantity": 20,
+          "partId": "1f2e3d4c-5b6a-7f8e-9d0c-1b2a3f4e5d6c",
+          "itemId": "2025121701-0001",
+          "fileTypes": [
+            "ORIGINAL",
+            "PRE_SUPPORTED"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bld_014",
+      "startTime": "2026-01-04T23:45:00Z",
+      "endTime": "2026-01-04T23:49:00Z",
+      "status": "NEW",
+      "slicePath": null,
+      "batches": [
+        {
+          "quantity": 2,
+          "partId": "5a6b7c8d-9e0f-1a2b-3c4d-5e6f7a8b9c0d",
+          "itemId": "2025121801-0001",
+          "fileTypes": [
+            "ORIGINAL",
+            "PRE_SUPPORTED"
+          ]
+        },
+        {
+          "quantity": 9,
+          "partId": "9e0f1a2b-3c4d-5e6f-7a8b-9c0d1e2f3a4b",
+          "itemId": "2025121801-0002",
+          "fileTypes": [
+            "ORIGINAL",
+            "PRE_SUPPORTED"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bld_015",
+      "startTime": "2026-01-05T11:00:00Z",
+      "endTime": "2026-01-05T15:30:00Z",
+      "status": "NEW",
+      "slicePath": null,
+      "batches": [
+        {
+          "quantity": 5,
+          "partId": "3c4d5e6f-7a8b-9c0d-1e2f-3a4b5c6d7e8f",
+          "itemId": "2025121901-0001",
+          "fileTypes": [
+            "ORIGINAL",
+            "PRE_SUPPORTED"
+          ]
+        },
+        {
+          "quantity": 11,
+          "partId": "a1b2c3d4-e5f6-7a8b-9c0d-1e2f3a4b5c6d",
+          "itemId": "2025121901-0002",
+          "fileTypes": [
+            "ORIGINAL",
+            "PRE_SUPPORTED"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bld_016",
+      "startTime": "2026-01-06T09:00:00Z",
+      "endTime": "2026-01-06T13:00:00Z",
+      "status": "NEW",
+      "slicePath": null,
+      "batches": [
+        {
+          "quantity": 1,
+          "partId": "7f8e9d0c-1b2a-3f4e-5d6c-7b8a9f0e1d2c",
+          "itemId": "2025122001-0001",
+          "fileTypes": [
+            "ORIGINAL",
+            "PRE_SUPPORTED"
+          ]
+        },
+        {
+          "quantity": 6,
+          "partId": "9b0c1d2e-3f4a-5b6c-7d8e-9f0a1b2c3d4e",
+          "itemId": "2025122001-0002",
+          "fileTypes": [
+            "ORIGINAL",
+            "PRE_SUPPORTED"
+          ]
+        },
+        {
+          "quantity": 8,
+          "partId": "1f2e3d4c-5b6a-7f8e-9d0c-1b2a3f4e5d6c",
+          "itemId": "2025122001-0003",
+          "fileTypes": [
+            "ORIGINAL",
+            "PRE_SUPPORTED"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bld_017",
+      "startTime": "2026-01-07T16:00:00Z",
+      "endTime": "2025-01-07T20:00:00Z",
+      "status": "NEW",
+      "slicePath": null,
+      "batches": [
+        {
+          "quantity": 3,
+          "partId": "5e6f7a8b-9c0d-1e2f-3a4b-5c6d7e8f9a0b",
+          "itemId": "2025122101-0001",
+          "fileTypes": [
+            "ORIGINAL",
+            "PRE_SUPPORTED"
+          ]
+        },
+        {
+          "quantity": 2,
+          "partId": "e3f4a5b6-c7d8-9e0f-1a2b-3c4d5e6f7a8b",
+          "itemId": "2025122101-0002",
+          "fileTypes": [
+            "ORIGINAL",
+            "PRE_SUPPORTED"
+          ]
+        }
+      ]
+    }
+  ]
+}
